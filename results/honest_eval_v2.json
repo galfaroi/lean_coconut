@@ -1,0 +1,199 @@
+{
+  "eval_type": "exact_match_vs_gold",
+  "n_problems": 2000,
+  "n_samples": 8,
+  "k": 4,
+  "sigma": 0.2,
+  "temp": 1.0,
+  "note": "pass@k uses Chen et al. (2021) unbiased estimator. Correctness = normalized string match against gold tactic (LeanDojo <a> tags stripped), not Lean kernel. CoT and Coconut both use multinomial sampling at temp=1.0 for symmetric comparison.",
+  "CoT": {
+    "pass@1_exact": 0.0113,
+    "pass@4_exact": 0.0452,
+    "diversity_gap": 0.0339,
+    "fraction_solved_any": 0.0905,
+    "n_solved": 181,
+    "n_problems": 2000,
+    "n_samples": 8,
+    "elapsed_sec": 1189.4,
+    "top10_gold": [
+      [
+        "simp",
+        57
+      ],
+      [
+        "rfl",
+        37
+      ],
+      [
+        "gcongr",
+        22
+      ],
+      [
+        "positivity",
+        21
+      ],
+      [
+        "ring",
+        17
+      ],
+      [
+        "ext",
+        13
+      ],
+      [
+        "constructor",
+        12
+      ],
+      [
+        "norm_num",
+        12
+      ],
+      [
+        "linarith",
+        11
+      ],
+      [
+        "rintro rfl",
+        9
+      ]
+    ],
+    "top10_pred": [
+      [
+        "rfl",
+        331
+      ],
+      [
+        "constructor",
+        135
+      ],
+      [
+        "ext",
+        120
+      ],
+      [
+        "positivity",
+        120
+      ],
+      [
+        "congr",
+        115
+      ],
+      [
+        "simp",
+        88
+      ],
+      [
+        "linarith",
+        80
+      ],
+      [
+        "intro h",
+        68
+      ],
+      [
+        "gcongr",
+        67
+      ],
+      [
+        "norm_num",
+        65
+      ]
+    ]
+  },
+  "Coconut": {
+    "pass@1_exact": 0.0119,
+    "pass@4_exact": 0.0475,
+    "diversity_gap": 0.0356,
+    "fraction_solved_any": 0.095,
+    "n_solved": 190,
+    "n_problems": 2000,
+    "n_samples": 8,
+    "elapsed_sec": 1361.8,
+    "top10_gold": [
+      [
+        "simp",
+        57
+      ],
+      [
+        "rfl",
+        37
+      ],
+      [
+        "gcongr",
+        22
+      ],
+      [
+        "positivity",
+        21
+      ],
+      [
+        "ring",
+        17
+      ],
+      [
+        "ext",
+        13
+      ],
+      [
+        "constructor",
+        12
+      ],
+      [
+        "norm_num",
+        12
+      ],
+      [
+        "linarith",
+        11
+      ],
+      [
+        "rintro rfl",
+        9
+      ]
+    ],
+    "top10_pred": [
+      [
+        "rfl",
+        245
+      ],
+      [
+        "constructor",
+        216
+      ],
+      [
+        "gcongr",
+        175
+      ],
+      [
+        "ext",
+        173
+      ],
+      [
+        "simp",
+        124
+      ],
+      [
+        "congr",
+        90
+      ],
+      [
+        "positivity",
+        89
+      ],
+      [
+        "intro h",
+        86
+      ],
+      [
+        "congr 1",
+        76
+      ],
+      [
+        "linarith",
+        68
+      ]
+    ]
+  },
+  "diversity_gap_delta": 0.0017,
+  "winner": "Coconut"
+}

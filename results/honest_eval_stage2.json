@@ -1,0 +1,298 @@
+{
+  "eval_type": "exact_match_vs_gold",
+  "test_file": "val.jsonl",
+  "seed": 42,
+  "n_problems": 150,
+  "n_samples": 8,
+  "k": 4,
+  "sigma": 0.2,
+  "temp": 1.0,
+  "note": "pass@k uses Chen et al. (2021) unbiased estimator. Correctness = normalized string match against gold tactic (LeanDojo <a> tags stripped), not Lean kernel. CoT, Coconut-1 (1-step latent), and Coconut-2 (2-step latent) all use multinomial sampling at temp=1.0 for symmetric comparison.",
+  "CoT": {
+    "pass@1_exact": 0.0,
+    "pass@4_exact": 0.0,
+    "diversity_gap": 0.0,
+    "fraction_solved_any": 0.0,
+    "n_solved": 0,
+    "n_problems": 150,
+    "n_samples": 8,
+    "elapsed_sec": 39.3,
+    "top10_gold": [
+      [
+        "ext",
+        17
+      ],
+      [
+        "induction n",
+        14
+      ],
+      [
+        "omega",
+        12
+      ],
+      [
+        "intro h",
+        12
+      ],
+      [
+        "rfl",
+        10
+      ],
+      [
+        "cases h",
+        10
+      ],
+      [
+        "ring",
+        10
+      ],
+      [
+        "simp",
+        10
+      ],
+      [
+        "funext",
+        10
+      ],
+      [
+        "constructor",
+        9
+      ]
+    ],
+    "top10_pred": [
+      [
+        "n funext n funext n funext n funext",
+        95
+      ],
+      [
+        "h rfl h rfl h rfl h rfl",
+        43
+      ],
+      [
+        "[ cases [ cases [ cases [ cases",
+        35
+      ],
+      [
+        "ring rw ring rw ring ] ring rw",
+        26
+      ],
+      [
+        "norm_num decide norm_num decide norm_num decide norm_num decide",
+        25
+      ],
+      [
+        "norm_num exact norm_num exact norm_num exact norm_num exact",
+        20
+      ],
+      [
+        "exact funext exact funext exact funext exact funext",
+        18
+      ],
+      [
+        "apply ext nat ext nat add_comm ext nat",
+        14
+      ],
+      [
+        "funext induction h rfl h rfl h rfl",
+        14
+      ],
+      [
+        ". simp . simp . simp . simp",
+        13
+      ]
+    ]
+  },
+  "Coconut": {
+    "pass@1_exact": 0.0033,
+    "pass@4_exact": 0.0133,
+    "diversity_gap": 0.01,
+    "fraction_solved_any": 0.0267,
+    "n_solved": 4,
+    "n_problems": 150,
+    "n_samples": 8,
+    "elapsed_sec": 15.6,
+    "top10_gold": [
+      [
+        "ext",
+        17
+      ],
+      [
+        "induction n",
+        14
+      ],
+      [
+        "omega",
+        12
+      ],
+      [
+        "intro h",
+        12
+      ],
+      [
+        "rfl",
+        10
+      ],
+      [
+        "cases h",
+        10
+      ],
+      [
+        "ring",
+        10
+      ],
+      [
+        "simp",
+        10
+      ],
+      [
+        "funext",
+        10
+      ],
+      [
+        "constructor",
+        9
+      ]
+    ],
+    "top10_pred": [
+      [
+        "n",
+        108
+      ],
+      [
+        "h",
+        85
+      ],
+      [
+        "[ h",
+        74
+      ],
+      [
+        "nat . exact norm_num exact norm_num exact norm_num",
+        42
+      ],
+      [
+        "cases h",
+        42
+      ],
+      [
+        "omega",
+        22
+      ],
+      [
+        "nat . add_comm ring add_comm h",
+        18
+      ],
+      [
+        "funext",
+        18
+      ],
+      [
+        "ring rw [ h [ h",
+        17
+      ],
+      [
+        "nat . add_comm h add_comm ring add_comm h",
+        15
+      ]
+    ]
+  },
+  "Coconut2": {
+    "pass@1_exact": 0.0225,
+    "pass@4_exact": 0.09,
+    "diversity_gap": 0.0675,
+    "fraction_solved_any": 0.18,
+    "n_solved": 27,
+    "n_problems": 150,
+    "n_samples": 8,
+    "elapsed_sec": 12.7,
+    "top10_gold": [
+      [
+        "ext",
+        17
+      ],
+      [
+        "induction n",
+        14
+      ],
+      [
+        "omega",
+        12
+      ],
+      [
+        "intro h",
+        12
+      ],
+      [
+        "rfl",
+        10
+      ],
+      [
+        "cases h",
+        10
+      ],
+      [
+        "ring",
+        10
+      ],
+      [
+        "simp",
+        10
+      ],
+      [
+        "funext",
+        10
+      ],
+      [
+        "constructor",
+        9
+      ]
+    ],
+    "top10_pred": [
+      [
+        "constructor",
+        84
+      ],
+      [
+        "omega",
+        76
+      ],
+      [
+        "cases h",
+        70
+      ],
+      [
+        "ring",
+        45
+      ],
+      [
+        "intro h",
+        43
+      ],
+      [
+        "ext",
+        43
+      ],
+      [
+        "induction n",
+        41
+      ],
+      [
+        "rw [ h",
+        39
+      ],
+      [
+        "rfl exact rfl exact rfl exact rfl exact",
+        34
+      ],
+      [
+        "ring rw [ h",
+        34
+      ]
+    ]
+  },
+  "diversity_gap_delta_1": 0.01,
+  "winner_1": "Coconut-1",
+  "diversity_gap_delta_2": 0.0675,
+  "winner_2": "Coconut-2",
+  "diversity_gap_delta_2_vs_1": 0.0575
+}

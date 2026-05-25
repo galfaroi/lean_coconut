@@ -1,0 +1,12 @@
+{
+  "vocab_size": 8192,
+  "special_tokens": [
+    "<pad>",
+    "<bot>",
+    "<eot>",
+    "<state_sep>",
+    "<unk>",
+    "<bos>",
+    "<eos>"
+  ]
+}

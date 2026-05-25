@@ -1,0 +1,395 @@
+{
+  "eval_type": "exact_match_vs_gold",
+  "test_file": "test_leandojo.jsonl",
+  "seed": 42,
+  "n_problems": 2000,
+  "n_samples": 8,
+  "k": 4,
+  "sigma": 0.2,
+  "temp": 1.0,
+  "note": "pass@k uses Chen et al. (2021) unbiased estimator. Correctness = normalized string match against gold tactic (LeanDojo <a> tags stripped), not Lean kernel. CoT, Coconut-1 (1-step latent), and Coconut-2 (2-step latent) all use multinomial sampling at temp=1.0 for symmetric comparison.",
+  "CoT": {
+    "pass@1_exact": 0.0,
+    "pass@4_exact": 0.0,
+    "diversity_gap": 0.0,
+    "fraction_solved_any": 0.0,
+    "n_solved": 0,
+    "n_problems": 2000,
+    "n_samples": 8,
+    "elapsed_sec": 527.9,
+    "top10_gold": [
+      [
+        "simp",
+        52
+      ],
+      [
+        "rfl",
+        37
+      ],
+      [
+        "positivity",
+        20
+      ],
+      [
+        "gcongr",
+        17
+      ],
+      [
+        "ring",
+        16
+      ],
+      [
+        "ext",
+        13
+      ],
+      [
+        "constructor",
+        12
+      ],
+      [
+        "rintro rfl",
+        9
+      ],
+      [
+        "intro h",
+        9
+      ],
+      [
+        "ext x",
+        8
+      ]
+    ],
+    "top10_pred": [
+      [
+        ") hn t . ^ _right trans",
+        108
+      ],
+      [
+        ") hn equiv 0 list . ^ _right",
+        48
+      ],
+      [
+        ") hn t . ^ hb",
+        32
+      ],
+      [
+        "0 list . ^ _right trans",
+        31
+      ],
+      [
+        "c equiv",
+        28
+      ],
+      [
+        "x or . ^ _right trans",
+        27
+      ],
+      [
+        ") hn equiv 0 subtype set z with",
+        26
+      ],
+      [
+        "1 {",
+        26
+      ],
+      [
+        "x or . t refine ha [ le_antisymm",
+        21
+      ],
+      [
+        "y . ^ _right trans",
+        20
+      ]
+    ]
+  },
+  "Coconut": {
+    "pass@1_exact": 0.0002,
+    "pass@4_exact": 0.0008,
+    "diversity_gap": 0.0006,
+    "fraction_solved_any": 0.0015,
+    "n_solved": 3,
+    "n_problems": 2000,
+    "n_samples": 8,
+    "elapsed_sec": 216.6,
+    "top10_gold": [
+      [
+        "simp",
+        52
+      ],
+      [
+        "rfl",
+        37
+      ],
+      [
+        "positivity",
+        20
+      ],
+      [
+        "gcongr",
+        17
+      ],
+      [
+        "ring",
+        16
+      ],
+      [
+        "ext",
+        13
+      ],
+      [
+        "constructor",
+        12
+      ],
+      [
+        "rintro rfl",
+        9
+      ],
+      [
+        "intro h",
+        9
+      ],
+      [
+        "ext x",
+        8
+      ]
+    ],
+    "top10_pred": [
+      [
+        "simp",
+        170
+      ],
+      [
+        "rw [ ) . exact . exact .",
+        42
+      ],
+      [
+        "exact . exact . exact . exact .",
+        37
+      ],
+      [
+        "refine . exact . exact . exact .",
+        13
+      ],
+      [
+        "rfl",
+        12
+      ],
+      [
+        "rfl simp",
+        12
+      ],
+      [
+        "finitary",
+        11
+      ],
+      [
+        "simp_rw ( , ( , ( , (",
+        11
+      ],
+      [
+        "i , ( , ( , ( ,",
+        10
+      ],
+      [
+        "data const x , ( , ( ,",
+        9
+      ]
+    ]
+  },
+  "Coconut2": {
+    "pass@1_exact": 0.0,
+    "pass@4_exact": 0.0,
+    "diversity_gap": 0.0,
+    "fraction_solved_any": 0.0,
+    "n_solved": 0,
+    "n_problems": 2000,
+    "n_samples": 8,
+    "elapsed_sec": 231.6,
+    "top10_gold": [
+      [
+        "simp",
+        52
+      ],
+      [
+        "rfl",
+        37
+      ],
+      [
+        "positivity",
+        20
+      ],
+      [
+        "gcongr",
+        17
+      ],
+      [
+        "ring",
+        16
+      ],
+      [
+        "ext",
+        13
+      ],
+      [
+        "constructor",
+        12
+      ],
+      [
+        "rintro rfl",
+        9
+      ],
+      [
+        "intro h",
+        9
+      ],
+      [
+        "ext x",
+        8
+      ]
+    ],
+    "top10_pred": [
+      [
+        "open_source mm xu _hi id_eq hi_a mm",
+        96
+      ],
+      [
+        "open_source mm xu _hi id_eq _mul_of_ h4",
+        58
+      ],
+      [
+        "open_source mm xu _hi id_eq a_h_left eq_of_ne",
+        40
+      ],
+      [
+        "open_source eq_of_ne xu _hi id_eq hi_a mm",
+        31
+      ],
+      [
+        "open_source mm xu _hi id_eq h_tendsto cos_pos",
+        31
+      ],
+      [
+        "open_source mm xu _hi y_in isowhisker icate",
+        29
+      ],
+      [
+        "open_source mm xu _hi id_eq hi_a min_le_",
+        28
+      ],
+      [
+        "open_source eq_of_ne xu _hi id_eq _mul_of_ h4",
+        28
+      ],
+      [
+        "open_source mm xu _hi id_eq h_tendsto hsrc",
+        20
+      ],
+      [
+        "open_source mm xu _hi hai struct icate",
+        19
+      ]
+    ]
+  },
+  "Coconut3": {
+    "pass@1_exact": 0.0,
+    "pass@4_exact": 0.0,
+    "diversity_gap": 0.0,
+    "fraction_solved_any": 0.0,
+    "n_solved": 0,
+    "n_problems": 2000,
+    "n_samples": 8,
+    "elapsed_sec": 234.4,
+    "top10_gold": [
+      [
+        "simp",
+        52
+      ],
+      [
+        "rfl",
+        37
+      ],
+      [
+        "positivity",
+        20
+      ],
+      [
+        "gcongr",
+        17
+      ],
+      [
+        "ring",
+        16
+      ],
+      [
+        "ext",
+        13
+      ],
+      [
+        "constructor",
+        12
+      ],
+      [
+        "rintro rfl",
+        9
+      ],
+      [
+        "intro h",
+        9
+      ],
+      [
+        "ext x",
+        8
+      ]
+    ],
+    "top10_pred": [
+      [
+        "open_source mm xu _hi id_eq _mul_of_ h4",
+        44
+      ],
+      [
+        "open_source mm xu _hi id_eq hi_a min_le_",
+        31
+      ],
+      [
+        "open_source mm xu _hi hai struct icate",
+        31
+      ],
+      [
+        "open_source mm xu _hi hai struct hape",
+        27
+      ],
+      [
+        "open_source mm xu _hi hai h_rpow_ bounds",
+        25
+      ],
+      [
+        "open_source eq_of_ne xu _hi hai struct icate",
+        21
+      ],
+      [
+        "open_source eq_of_ne xu _hi id_eq hi_a min_le_",
+        20
+      ],
+      [
+        "open_source mm xu _hi id_eq hi_a mm",
+        20
+      ],
+      [
+        "open_source mm xu _hi y_in isowhisker icate",
+        17
+      ],
+      [
+        "open_source eq_of_ne xu _hi id_eq _mul_of_ h4",
+        16
+      ]
+    ]
+  },
+  "diversity_gap_delta_1": 0.0006,
+  "winner_1": "Tie",
+  "diversity_gap_delta_2": 0.0,
+  "winner_2": "Tie",
+  "diversity_gap_delta_2_vs_1": -0.0006,
+  "diversity_gap_delta_3": 0.0,
+  "winner_3": "Tie",
+  "diversity_gap_delta_3_vs_2": 0.0
+}

@@ -1,0 +1,26 @@
+{
+  "note": "Headline numbers from honest_eval_gpt2_clean.json. Metric: normalized exact-match vs gold tactic (LeanDojo <a> tags stripped). No mock verifier. Chen et al. (2021) unbiased pass@k estimator. Seed=42.",
+  "model": "GPT-2 Small (~92M, from scratch)",
+  "test_file": "test_clean.jsonl",
+  "n_problems": 1993,
+  "n_samples": 8,
+  "k": 4,
+  "sigma": 0.2,
+  "CoT": {
+    "pass@1": 0.0115,
+    "pass@4": 0.0459,
+    "diversity_gap": 0.0344,
+    "n_solved": 183,
+    "n_problems": 1993
+  },
+  "Coconut": {
+    "pass@1": 0.0117,
+    "pass@4": 0.0469,
+    "diversity_gap": 0.0352,
+    "n_solved": 187,
+    "n_problems": 1993
+  },
+  "diversity_gap_delta": 0.0008,
+  "winner": "Coconut",
+  "source": "results/honest_eval_gpt2_clean.json"
+}
